@@ -1,4 +1,4 @@
-The names of the crafting table handlers are:
+The zen class names of the crafting table handlers are:
 * `mods.lotr.ct.angmar`
 * `mods.lotr.ct.blueDwarves`
 * `mods.lotr.ct.dale`
