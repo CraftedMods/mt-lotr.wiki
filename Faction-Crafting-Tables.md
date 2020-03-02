@@ -1,0 +1,27 @@
+The names of the crafting table handlers are:
+* `mods.lotr.ct.angmar`
+* `mods.lotr.ct.blueDwarves`
+* `mods.lotr.ct.dale`
+* `mods.lotr.ct.dolAmroth`
+* `mods.lotr.ct.dolGuldur`
+* `mods.lotr.ct.dorwinion`
+* `mods.lotr.ct.dunland`
+* `mods.lotr.ct.dwarves`
+* `mods.lotr.ct.lothlorien`
+* `mods.lotr.ct.gondor`
+* `mods.lotr.ct.gulf`
+* `mods.lotr.ct.gundabad`
+* `mods.lotr.ct.halfTrolls`
+* `mods.lotr.ct.highElves`
+* `mods.lotr.ct.hobbits`
+* `mods.lotr.ct.isengard`
+* `mods.lotr.ct.mordor`
+* `mods.lotr.ct.moredain`
+* `mods.lotr.ct.nearHarad`
+* `mods.lotr.ct.rangers`
+* `mods.lotr.ct.rhun`
+* `mods.lotr.ct.rivendell`
+* `mods.lotr.ct.rohan`
+* `mods.lotr.ct.tauredain`
+* `mods.lotr.ct.umbar`
+* `mods.lotr.ct.woodElves`
