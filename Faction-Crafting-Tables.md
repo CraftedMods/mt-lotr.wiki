@@ -49,7 +49,7 @@ Removes the shaped recipes from the faction crafting table matching the specifie
 #### Parameter constraints:
 * `result` musn't be null
 
-### `remvoveShapeless(result, ingredients)`
+### `removeShapeless(result, ingredients)`
 Removes the shapeless recipes from the faction crafting table matching the specified criteria. `ingredients` can be null, which means that all shapeless recipes producing the `output` result will be removed. `ingredients` is a one-dimensional array containing the ingredients.
 #### Parameter constraints:
 * `result` musn't be null
